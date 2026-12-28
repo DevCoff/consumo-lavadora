@@ -2,6 +2,12 @@
 
 Aplicação Java Web desenvolvida para calcular e analisar o consumo energético anual de uma lavadora de roupas, com processamento no servidor utilizando apenas a biblioteca padrão do Java.
 
+## Acesso à aplicação
+
+- **Endereço público (Render):** https://consumo-lavadora-gdip.onrender.com
+
+> Observação: no plano gratuito do Render, a instância entra em suspensão após períodos de inatividade e pode levar cerca de 50 segundos para responder na primeira requisição.
+
 ## Objetivo acadêmico
 
 Projeto elaborado como Atividade Prática Final da disciplina **Programação Java para Web**, com foco na construção de uma aplicação web completa em Java puro (sem frameworks externos ou banco de dados), aplicando boas práticas de validação de entrada, precisão decimal, separação de responsabilidades e preparo para implantação em contêiner.
