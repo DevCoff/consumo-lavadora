@@ -1,0 +1,11 @@
+*.class
+*.log
+*.zip
+.env
+.idea/
+.vscode/
+target/
+build/
+out/
+.DS_Store
+Thumbs.db

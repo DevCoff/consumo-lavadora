@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consumo da lavadora</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="disciplina">Programação Java para Web</p>
+      <h1>Consumo da lavadora</h1>
+      <p>Informe o consumo de energia de cada mês para calcular o gasto anual.</p>
+    </header>
+    <form method="post" action="/">
+      <div class="identificacao">
+        <label for="nome">Nome do aluno
+          <input id="nome" name="nome" required maxlength="100" placeholder="Nome completo" autocomplete="name" value="%s">
+        </label>
+        <label for="tarifa">Tarifa (R$/kWh)
+          <input id="tarifa" name="tarifa" inputmode="decimal" maxlength="16" required value="%s">
+        </label>
+      </div>
+      <p class="nota">Referência residencial RGE · RS · R$ 0,94461/kWh (19/06/2026 a 18/06/2027, sem tributos e bandeiras).</p>
+      <fieldset>
+        <legend>Consumo mensal (kWh)</legend>
+        <div class="meses">%s</div>
+      </fieldset>
+      %s
+      <div class="acoes">
+        <button type="submit">Calcular consumo</button>
+        <a class="limpar" href="/">Limpar</a>
+      </div>
+    </form>
+    %s
+  </main>
+</body>
+</html>

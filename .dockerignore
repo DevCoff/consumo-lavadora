@@ -1,0 +1,16 @@
+.git
+.gitignore
+.dockerignore
+README.md
+iniciar.bat
+*.class
+*.log
+*.zip
+.env
+.idea/
+.vscode/
+target/
+build/
+out/
+.DS_Store
+Thumbs.db
